@@ -1,0 +1,38 @@
+{
+
+    "login":
+    {
+        "username":"//*[@name='username']",
+        "password":"//*[@name='password']",
+        "loginBtn":"//*[@type='submit']",
+        "dashboard":"(//*[text()='Dashboard'])[2]",
+        "invalidCreds":"//*[text()='Invalid credentials']"
+
+    },
+
+    "search":
+    {
+        "adminTab":"//*[@class='oxd-main-menu-item']//*[text()='Admin']",
+        "userName":"(//*[text()='Username']/following::input)[1]",
+        "searchBtn":"//*[text()=' Search ']",
+        "recordFound":"//div[@class='oxd-table-card']//div[2]//div[1]"
+    },
+
+    "addUser":
+    {
+        "addBtn":"//button[normalize-space()='Add']",
+        "userRoleDropdown":"//label[text()='User Role']/following::div[@class='oxd-select-text-input'][1]",
+        "userRoleOption":"//div[@role='option']//span[text()='{option}']",
+        "employeeName":"(//label[text()='Employee Name']/following::input)[1]",
+        "employeeSuggestion":"(//div[@role='option']//span[contains(normalize-space(.),'{employeeName}')])[1]",
+        "username":"(//label[text()='Username']/following::input)[1]",
+        "statusDropdown":"//label[text()='Status']/following::div[@class='oxd-select-text-input'][1]",
+        "statusOption":"//div[@role='option']//span[text()='{option}']",
+        "password":"(//label[text()='Password']/following::input)[1]",
+        "confirmPassword":"//label[text()='Confirm Password']/following::input",
+        "saveBtn":"//button[normalize-space()='Save']",
+        "successMessage":"//div[contains(@class,'oxd-toast-content')]//p[text()='Success']"
+    }   
+
+
+}

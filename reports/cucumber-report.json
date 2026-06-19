@@ -1,0 +1,403 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "orangehrm-login;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 23,
+        "name": "Invalid Login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 7354354200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user navigates to url",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:9"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30031696800,
+              "error_message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n    at BasePage.<anonymous> (D:\\Playwright_Project\\src\\pages\\BasePage.ts:14:25)\n    at D:\\Playwright_Project\\src\\pages\\BasePage.ts:8:71\n    at __awaiter (D:\\Playwright_Project\\src\\pages\\BasePage.ts:4:12)\n    at BasePage.navigate (D:\\Playwright_Project\\src\\pages\\BasePage.ts:19:16)\n    at AllureCucumberWorld.<anonymous> (D:\\Playwright_Project\\src\\stepDefinitions\\loginSteps.ts:12:24)\n    at D:\\Playwright_Project\\src\\stepDefinitions\\loginSteps.ts:8:71\n    at __awaiter (D:\\Playwright_Project\\src\\stepDefinitions\\loginSteps.ts:4:12)\n    at AllureCucumberWorld.<anonymous> (D:\\Playwright_Project\\src\\stepDefinitions\\loginSteps.ts:22:12)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user enters username \"Admin\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:26"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "user enters password \"admin1234\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:32"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user clicks on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:38"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "application shows error message Invalid credentials",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:50"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 31933681199,
+              "error_message": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\n    at AllureCucumberWorld.<anonymous> (D:\\Playwright_Project\\src\\hooks\\hooks.ts:31:39)\n    at D:\\Playwright_Project\\src\\hooks\\hooks.ts:8:71\n    at __awaiter (D:\\Playwright_Project\\src\\hooks\\hooks.ts:4:12)\n    at AllureCucumberWorld.<anonymous> (D:\\Playwright_Project\\src\\hooks\\hooks.ts:27:12)"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "orangehrm-login;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Invalid Login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4584342799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user navigates to url",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12361514799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user enters username \"Admin1\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1519221400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "user enters password \"admin123\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 86061199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user clicks on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5976365900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "application shows error message Invalid credentials",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4505159499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 23020738599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "orangehrm-login;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Invalid Login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2498249500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user navigates to url",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4586168999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user enters username \"Admin@\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 550446900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "user enters password \"admin123\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58553500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user clicks on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 798014399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "application shows error message Invalid credentials",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5150924700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 17653570700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "orangehrm-login;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Invalid Login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5186284800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user navigates to url",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4833556000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user enters username \"ADMIN123\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 590040099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "user enters password \"ADMIN123\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 54546100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user clicks on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 749599799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "application shows error message Invalid credentials",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4053915199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 20977554600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "orangehrm-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OrangeHRM Login",
+    "tags": [],
+    "uri": "src\\features\\login.feature"
+  }
+]
